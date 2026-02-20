@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Event Ticket Purchase</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    .container {
+      max-width: 500px;
+      margin: 50px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    h1 { margin-bottom: 10px; }
+    select, button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 15px;
+      font-size: 16px;
+    }
+    button {
+      background: black;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      opacity: 0.9;
+    }
+    .footer {
+      margin-top: 20px;
+      font-size: 14px;
+      color: gray;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Masta Lagos Summit 2026</h1>
+    <p>March 28, 2026 | Lagos</p>
+    <p>Join industry leaders, builders and creators for a powerful networking experience.</p>
+
+    <select id="ticket">
+      <option value="5000">Regular - ₦5,000</option>
+      <option value="15000">VIP - ₦15,000</option>
+      <option value="100000">Table for 5 - ₦100,000</option>
+    </select>
+
+    <button onclick="payNow()">Buy Ticket</button>
+
+    <div class="footer">
+      For enquiries: support@yourevent.com
+    </div>
+  </div>
+
+<script>
+function payNow() {
+  let amount = document.getElementById("ticket").value;
+  alert("Redirecting to payment for ₦" + amount);
+  // Replace with payment gateway link
+  window.location.href = "https://your-payment-link.com";
+}
+</script>
+
+</body>
+</html>
